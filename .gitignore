@@ -1,0 +1,12 @@
+# Binaries
+oapivet
+oapivet.exe
+*.out
+coverage.txt
+
+# Local IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+.env
+*.local
